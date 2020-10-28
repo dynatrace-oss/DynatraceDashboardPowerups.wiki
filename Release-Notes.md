@@ -1,0 +1,17 @@
+Release notes for Dashboard Powerups:
+- 1.23 - Add release notes link
+- 1.22 - Adjust icon to purple if there are new unacknowledged changes
+- 1.20 - Update popup styling and feedback link
+- 1.18 - Updated Extension build process
+- 1.16 - Add !PU(compare) and fix !PU(usqlstack)
+- 1.15 - Fix public dashboards for Powerups
+- 1.14 - Add !PU(usqlcolor) and fix js minification
+- 1.13 - Add sunburn mode and minor fix for bar charts
+- 1.12.1 - Critical fix for busted 1.12
+- 1.12 - Update storage handling of preferences
+- 1.11 - Updates to !PU(usqlstack) and !PU(math)
+- 1.10 - Add gradient heatmaps
+- 1.09 - Enhancements to !PU(sankey) and !PU(heatmap)
+- 1.08 - Add disclaimer tile handling, add revenue to !PU(sankey), switch to minified JS
+- 1.07 - Update !PU(heatmap)
+- 1.05 - Updated funnel
