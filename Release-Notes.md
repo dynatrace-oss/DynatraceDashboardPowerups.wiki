@@ -1,4 +1,7 @@
 Release notes for Dashboard Powerups:
+- 1.26 - Update !PU(usqlcolor)
+- 1.25 - More popup cleanup
+- 1.24 - Fix popup loop
 - 1.23 - Add release notes link
 - 1.22 - Adjust icon to purple if there are new unacknowledged changes
 - 1.20 - Update popup styling and feedback link
