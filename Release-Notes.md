@@ -1,4 +1,6 @@
 Release notes for Dashboard Powerups:
+- 1.29 - Fix critical OpenKit bug
+- 1.28 - Added !PU(stdev)
 - 1.27 - Added !PU(vlookup) and OpenKit beacon to measure usage
 - 1.26 - Update !PU(usqlcolor)
 - 1.25 - More popup cleanup
