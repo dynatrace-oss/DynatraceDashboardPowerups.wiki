@@ -1,4 +1,7 @@
 Release notes for Dashboard Powerups:
+- 1.32 - !PU(table) export to csv/xls
+- 1.31 - !PU(usqlcolor) for line charts, add dataLabels option for usqlstack
+- 1.30 - Finally good OpenKit data
 - 1.29 - Fix critical OpenKit bug, added !PU(100stack)
 - 1.28 - Added !PU(stdev)
 - 1.27 - Added !PU(vlookup) and OpenKit beacon to measure usage
